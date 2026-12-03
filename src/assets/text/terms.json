@@ -234,8 +234,8 @@
     }
   },
   "municipal": {
-    "label": "municipal",
-    "qualifier": "water use",
+    "label": "municipal water use",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": true,
     "imageLink": "",
