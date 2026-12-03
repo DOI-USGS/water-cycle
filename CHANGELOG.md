@@ -13,7 +13,7 @@ Here we track upcoming changes.
 - Clickable diagram labels for the English version: selecting a label opens a panel with its definition (side panel on desktop, bottom panel on mobile).
 - Interactive on/off toggle in the control panel. Off shows the static diagram with no clickable labels.
 - Version dropdown (Beginner/Advanced) that switches definition text. Beginner hides advanced-only labels along with their arrows and label background boxes. The dropdown is hidden when interactivity is off.
-- Term definitions for beginner and advanced versions (`src/assets/text/terms.json`)
+- English term definitions for beginner and advanced versions (`src/assets/text/terms.json`)
 - `npm run prepare-svgs` script to tag and slim down the diagram SVGs after an Illustrator export (documented in README)
 
 ### Changed 
