@@ -108,8 +108,8 @@
     }
   },
   "groundwater_recharge": {
-    "label": "groundwater",
-    "qualifier": "recharge",
+    "label": "groundwater recharge",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": false,
     "imageLink": "",
