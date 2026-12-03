@@ -540,7 +540,7 @@
     }
   },
   "reservoir": {
-    "label": "reservoir",
+    "label": "reservoirs",
     "qualifier": "",
     "type": "pool",
     "advancedOnly": false,
