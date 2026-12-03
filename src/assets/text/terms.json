@@ -54,8 +54,8 @@
     }
   },
   "ocean_circulation": {
-    "label": "ocean",
-    "qualifier": "circulation",
+    "label": "ocean circulation",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": false,
     "imageLink": "",
