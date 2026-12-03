@@ -378,7 +378,7 @@
     }
   },
   "river": {
-    "label": "river",
+    "label": "rivers",
     "qualifier": "",
     "type": "pool",
     "advancedOnly": false,
