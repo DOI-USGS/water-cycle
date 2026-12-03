@@ -126,8 +126,8 @@
     }
   },
   "groundwater_discharge_to_ocean": {
-    "label": "groundwater",
-    "qualifier": "discharge to ocean",
+    "label": "groundwater discharge to ocean",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": false,
     "imageLink": "",
