@@ -270,8 +270,8 @@
     }
   },
   "agricultural": {
-    "label": "agricultural",
-    "qualifier": "water use",
+    "label": "agricultural water use",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": true,
     "imageLink": "",
