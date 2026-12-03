@@ -36,8 +36,8 @@
     }
   },
   "ocean_evaporation": {
-    "label": "ocean",
-    "qualifier": "evaporation",
+    "label": "ocean evaporation",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": false,
     "imageLink": "",
