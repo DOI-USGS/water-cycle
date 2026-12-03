@@ -576,7 +576,7 @@
     }
   },
   "transport_of_moisture_from_ocean_to_land": {
-    "label": "Transport of moisture from ocean to land",
+    "label": "transport of moisture from ocean to land",
     "qualifier": "",
     "type": "flux",
     "advancedOnly": false,
