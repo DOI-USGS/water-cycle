@@ -10,7 +10,7 @@ Here we track upcoming changes.
 
 ### Added
 - URL routing for language selection, prepopulated from browser settings
-- Clickable diagram labels: selecting a label opens a panel with its definition (side panel on desktop, bottom panel on mobile).
+- Clickable diagram labels for the English version: selecting a label opens a panel with its definition (side panel on desktop, bottom panel on mobile).
 - Interactive on/off toggle in the control panel. Off shows the static diagram with no clickable labels.
 - Version dropdown (Beginner/Advanced) that switches definition text. Beginner hides advanced-only labels along with their arrows and label background boxes. The dropdown is hidden when interactivity is off.
 - Term definitions for beginner and advanced versions (`src/assets/text/terms.json`)
