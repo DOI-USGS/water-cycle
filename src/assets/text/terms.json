@@ -252,8 +252,8 @@
     }
   },
   "domestic": {
-    "label": "domestic",
-    "qualifier": "water use",
+    "label": "domestic water use",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": true,
     "imageLink": "",
