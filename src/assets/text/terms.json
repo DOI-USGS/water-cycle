@@ -288,8 +288,8 @@
     }
   },
   "grazing": {
-    "label": "grazing",
-    "qualifier": "water use",
+    "label": "grazing water use",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": true,
     "imageLink": "",
