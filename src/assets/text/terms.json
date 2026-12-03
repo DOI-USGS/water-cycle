@@ -216,8 +216,8 @@
     }
   },
   "industrial": {
-    "label": "industrial",
-    "qualifier": "water use",
+    "label": "industrial water use",
+    "qualifier": "",
     "type": "flux",
     "advancedOnly": true,
     "imageLink": "",
