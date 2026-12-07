@@ -11,6 +11,7 @@
 //   - <defs> entries (gradients, filters, masks, embedded images) that nothing
 //     references any more
 //   - unused rules in the embedded <style>
+// It also adds a sans-serif fallback to font stacks that lack one.
 // Everything else, including ids and the data-term / data-arrow-term /
 // data-box-term tags the app relies on, is left as is. Safe to re-run.
 
@@ -55,9 +56,21 @@ const removeUnreferencedDefs = {
 
 const countTags = (svg) => (svg.match(/data-(?:arrow-|box-)?term=/g) ?? []).length
 
+// Illustrator writes font stacks like `Univers-CondensedLight,"Univers 47
+// Condensed Light"` with no generic fallback. The site doesn't load Univers, so
+// browsers fall back to their default font, which is a serif on macOS. End each
+// stack with sans-serif. Safe to re-run.
+const GENERIC_FONTS = /\b(?:sans-serif|serif|monospace|cursive|fantasy|system-ui)\s*$/
+// The stack runs to the next ; or }, but `&quot;` (how the export quotes font
+// names) contains a ; of its own, so it is matched as one unit.
+const addSansSerifFallback = (svg) => svg.replace(/font-family:((?:&quot;|[^;}])*)/g, (match, stack) => {
+  const decoded = stack.replace(/&quot;/g, '"')
+  return GENERIC_FONTS.test(decoded) ? match : `font-family:${stack.trimEnd()},sans-serif`
+})
+
 for (const file of files) {
   const input = fs.readFileSync(file, 'utf8')
-  const output = optimize(input, {
+  const output = addSansSerifFallback(optimize(input, {
     multipass: true,
     js2svg: { pretty: true, indent: 2 },
     plugins: [
@@ -67,7 +80,7 @@ for (const file of files) {
       // The SVG is only styled by its own <style>, so unused-rule detection is safe.
       { name: 'minifyStyles', params: { usage: { force: true } } }
     ]
-  }).data
+  }).data)
   if (countTags(output) !== countTags(input)) {
     throw new Error(`${path.basename(file)}: stripping changed the number of tags, not writing`)
   }

@@ -28,14 +28,8 @@
           :aria-label="zoomOutLabel"
           @click="emit('zoom-out')"
         >
-          -
-<button
-class="button control-action control-small"
-:aria-label="zoomOutLabel"
-@click="emit('zoom-out')"
->
-−
-</button>
+          −
+        </button>
       </li>
       <li class="control-item">
         <label

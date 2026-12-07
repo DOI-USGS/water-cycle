@@ -5,6 +5,7 @@
     :class="{ 'term-panel--empty': !term }"
     :lang="lang"
     aria-live="polite"
+    @keydown.esc="term && emit('close')"
   >
     <template v-if="term">
       <header class="term-panel__header">
@@ -18,24 +19,26 @@
             class="term-panel__qualifier"
           >{{ term.qualifier }}</span>
         </h2>
-        <button
-          type="button"
-          class="term-panel__close"
-          :aria-label="closeLabel"
-          :title="closeLabel"
-          @click="emit('close')"
-        >
-          <FontAwesomeIcon
-            :icon="['fas', 'xmark']"
-            aria-hidden="true"
-          />
-        </button>
       </header>
       <div class="term-panel__body">
         <p class="term-panel__definition">
           {{ term.definition }}
         </p>
       </div>
+      <!-- After the definition in the DOM so screen readers read the term and
+           definition first; the grid places it top-right. No title attribute:
+           Screenreader reads a title that repeats the aria-label a second time. -->
+      <button
+        type="button"
+        class="term-panel__close"
+        :aria-label="closeLabel"
+        @click="emit('close')"
+      >
+        <FontAwesomeIcon
+          :icon="['fas', 'xmark']"
+          aria-hidden="true"
+        />
+      </button>
     </template>
 
     <!-- Resting state: prompt the user to click a label. -->
@@ -83,8 +86,13 @@ const hintText = computed(() => (
 <style scoped lang="scss">
 .term-panel {
   box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
+  /* Header and close button share the top row; the body fills the rest and
+     scrolls. Grid lets the close button follow the definition in the DOM
+     while still sitting in the header row. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
+  align-content: start;
   background: #ffffff;
   border: 1px solid #949494;
   border-radius: 0.4rem;
@@ -92,12 +100,9 @@ const hintText = computed(() => (
 }
 
 .term-panel__header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid #d8d8d8;
+  grid-column: 1;
+  grid-row: 1;
+  padding: 0.75rem 0 0.75rem 1rem;
 }
 
 .term-panel__title {
@@ -127,7 +132,10 @@ const hintText = computed(() => (
 }
 
 .term-panel__close {
-  flex: 0 0 auto;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  margin: 0.75rem 1rem 0 0.75rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -153,6 +161,9 @@ const hintText = computed(() => (
 }
 
 .term-panel__body {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  border-top: 1px solid #d8d8d8;
   min-height: 0;
   overflow: auto;
   overscroll-behavior: contain;
@@ -165,6 +176,7 @@ const hintText = computed(() => (
 }
 
 .term-panel__hint {
+  grid-column: 1 / -1;
   margin: 0;
   padding: 1rem;
   color: #4a4a4a;
@@ -175,6 +187,13 @@ const hintText = computed(() => (
 @media screen and (max-width: 600px) {
   .term-panel__title {
     font-size: 1.4rem;
+  }
+
+  /* On phones the panel sits below the diagram and grows to fit the whole
+     definition, so a swipe anywhere on it scrolls the page. The desktop
+     sidebar keeps its own scrolling. */
+  .term-panel__body {
+    overflow: visible;
   }
 }
 </style>

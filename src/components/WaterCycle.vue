@@ -43,12 +43,14 @@
           @touchend="handleTouchEnd"
         >
           <WaterCycleLabels
+            ref="labelsRef"
             :language="selectedLanguage"
             :level="selectedLevel"
             :interactive="labelsInteractive"
             :selected-id="selectedTerm?.id ?? null"
             @term-select="onTermSelect"
             @term-deselect="onTermDeselect"
+            @label-focus="panIntoView"
           />
         </div>
         <div
@@ -108,7 +110,7 @@
         class="diagram-term-panel"
         :term="selectedTerm"
         :language="selectedLanguage"
-        @close="onTermDeselect"
+        @close="onPanelClose"
       />
     </div>
     <DiagramInfoControls
@@ -319,6 +321,40 @@ function clampPan(panX, panY) {
     x: Math.max(Math.min(panX, maxX), -maxX),
     y: Math.max(Math.min(panY, maxY), -maxY)
   }
+}
+
+// Keyboard focus on a label that is outside the visible part of the zoomed
+// diagram pans it into view, so the focused label and its focus ring are never
+// off screen (WCAG 2.4.7 Focus Visible, 2.4.11 Focus Not Obscured). `rect` is
+// the label's screen rect.
+const FOCUS_PAN_MARGIN_PX = 24
+
+function panIntoView(rect) {
+  const container = zoomContainer.value
+  if (!container || !rect) return
+  // Focusing an element inside an overflow:hidden box can still scroll that
+  // box natively. Undo that, since the pan transform is the only offset the
+  // drag and zoom code knows about, and shift the rect to match.
+  const scrolled = { x: container.scrollLeft, y: container.scrollTop }
+  container.scrollLeft = 0
+  container.scrollTop = 0
+  const view = container.getBoundingClientRect()
+  const left = rect.left + scrolled.x
+  const right = rect.right + scrolled.x
+  const top = rect.top + scrolled.y
+  const bottom = rect.bottom + scrolled.y
+  // Distance to move the label so it sits inside the view with a margin; a
+  // label bigger than the view lines up with its top-left corner.
+  function shift(start, end, viewStart, viewEnd) {
+    if (start < viewStart + FOCUS_PAN_MARGIN_PX) return viewStart + FOCUS_PAN_MARGIN_PX - start
+    if (end > viewEnd - FOCUS_PAN_MARGIN_PX) {
+      return Math.max(viewEnd - FOCUS_PAN_MARGIN_PX - end, viewStart + FOCUS_PAN_MARGIN_PX - start)
+    }
+    return 0
+  }
+  const dx = shift(left, right, view.left, view.right)
+  const dy = shift(top, bottom, view.top, view.bottom)
+  if (dx || dy) pan.value = clampPan(pan.value.x + dx, pan.value.y + dy)
 }
 
 // on mobile calculate distance between fingers on screen
@@ -578,6 +614,16 @@ function onTermDeselect() {
   selectedTerm.value = null
 }
 
+// Closing from inside the panel (X button or Escape) removes the element that
+// had focus, so send focus back to the label that opened the panel.
+const labelsRef = ref(null)
+
+function onPanelClose() {
+  const termId = selectedTerm.value?.id
+  if (termId) labelsRef.value?.focusLabel(termId)
+  selectedTerm.value = null
+}
+
 // normalize an arbitrary language string to a supported code, or null
 function normalizeLanguage(languageCode) {
   if (!languageCode) return null
@@ -723,7 +769,8 @@ function closeInfoPanel() {
     flex: 0 0 auto;
     max-width: 100%;
     align-self: auto;
-    max-height: 45vh;
+    /* Full height: the definition scrolls with the page (see TermPanel.vue). */
+    max-height: none;
   }
 }
 </style>

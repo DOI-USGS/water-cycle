@@ -81,7 +81,7 @@
     "definitions": {
       "en": {
         "beginner": "Water that flows over the ground and into streams, rivers, and lakes after rain or snowmelt.",
-        "advanced": "Surface water that travels downhill across landscapes due to gravity, carrying water from precipitation and meltwater into streams, rivers, lakes, and eventually the ocean."
+        "advanced": "Surface water that travels downhill across landscapes due to gravity, carrying water from precipitation and meltwater into streams, rivers, lakes, and eventually the ocean. Runoff is a water cycle flux."
       },
       "es": {
         "beginner": "",
@@ -99,7 +99,7 @@
     "definitions": {
       "en": {
         "beginner": "Water that runs off streets, roofs, and sidewalks after it rains.",
-        "advanced": "Stormwater that flows over hard, paved surfaces in cities, often picking up pollutants as it moves into storm drains and local waterways."
+        "advanced": "Stormwater that flows over hard, paved surfaces in cities, often picking up pollutants as it moves into storm drains and local waterways. Urban runoff is a water cycle flux."
       },
       "es": {
         "beginner": "",
@@ -183,7 +183,7 @@
     "label": "streamflow",
     "qualifier": "to ocean",
     "type": "flux",
-    "advancedOnly": true,
+    "advancedOnly": false,
     "imageLink": "",
     "notes": "",
     "definitions": {
@@ -326,7 +326,7 @@
   "lakes_saline": {
     "label": "lakes",
     "qualifier": "saline",
-    "type": "",
+    "type": "pool",
     "advancedOnly": true,
     "imageLink": "",
     "notes": "",
