@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 2736 1419.19">
+<!--Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)-->
+  <defs>
+    <style>
+      .st54{opacity:.5}.st115,.st116,.st117,.st118,.st120,.st121,.st86,.st89,.st98{fill:none}.st159{opacity:.6}.st213{opacity:.7}.st117,.st86,.st98{stroke-miterlimit:10}.st376,.st378,.st379{font-family:Univers-CondensedLight,&quot;Univers 47 Condensed Light&quot;,sans-serif;font-weight:300}.st376{fill:#eaeaea}.st376,.st378,.st379{font-size:27px}.st115,.st116,.st118,.st120,.st121,.st89,.st98{stroke:#fff}.st89{stroke-width:2px}.st378,.st391,.st393{fill:#231f20}.st393,.st396,.st397{font-size:28px;letter-spacing:.02em}.st86{stroke:#85d0d0}.st117,.st120,.st86,.st98{stroke-width:6px}.st115,.st116,.st117,.st118,.st120,.st121,.st417,.st86,.st89,.st98{font-family:Univers-Condensed,&quot;Univers 57 Condensed&quot;,sans-serif;font-size:24px}.st430,.st431,.st434{opacity:.8}.st437{filter:url(#outer-glow-6)}.st438{filter:url(#outer-glow-7)}.st439{filter:url(#outer-glow-8)}.st440{filter:url(#outer-glow-9)}.st441{filter:url(#outer-glow-2)}.st442{filter:url(#outer-glow-3)}.st443{filter:url(#outer-glow-4)}.st444{filter:url(#outer-glow-5)}.st445{filter:url(#outer-glow-1)}.st116{stroke-width:3px}.st159,.st213,.st396,.st430,.st555,.st557,.st558{fill:#fff}.st555,.st560{opacity:.4}.st557{opacity:.82}.st558,.st561{opacity:.75}.st118{stroke-width:4px}.st581{isolation:isolate}.st612{opacity:.85}.st561,.st612{fill:#dae2e8}.st391{letter-spacing:0}.st121{stroke-width:5px}.st693{opacity:.9}.st722{opacity:.3}.st434{fill:#e8ecee}.st393,.st396,.st397{font-family:Univers-CondensedBold,&quot;Univers 67 Condensed&quot;,sans-serif;font-weight:700}.st115{stroke-width:7px}.st117{stroke:#b2c4d0}.st722{fill:#dbf0f2}.st805{filter:url(#outer-glow-11)}.st806{filter:url(#outer-glow-16)}.st808{filter:url(#outer-glow-13)}.st810{filter:url(#outer-glow-12)}.st811{filter:url(#outer-glow-10)}.st812{filter:url(#outer-glow-15)}.st813{filter:url(#outer-glow-14)}
+    </style>
+    <filter id="outer-glow-1" x="1376.88" y="316.86" width="193.68" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-2" x="1982.88" y="439.74" width="166.08" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur1" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur1" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-3" x="2441.76" y="409.02" width="184.32" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur2" stdDeviation="3.6"/>
+      <feFlood flood-color="#1d1b1c" flood-opacity="1"/>
+      <feComposite in2="blur2" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-4" x="950.64" y="408.54" width="117.36" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur3" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur3" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-5" x="705.84" y="662.46" width="109.44" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur4" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur4" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-6" x="941.04" y="784.14" width="111.6" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur5" stdDeviation="3.6"/>
+      <feFlood flood-color="#1d1b1c" flood-opacity="1"/>
+      <feComposite in2="blur5" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-7" x="1568.64" y="1032.06" width="207.84" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur6" stdDeviation="3.6"/>
+      <feFlood flood-color="#3c5157" flood-opacity=".8"/>
+      <feComposite in2="blur6" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-8" x="2129.28" y="967.98" width="213.84" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur7" stdDeviation="3.6"/>
+      <feFlood flood-color="#3c5157" flood-opacity=".8"/>
+      <feComposite in2="blur7" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-9" x="1239.36" y="1096.86" width="213.84" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur8" stdDeviation="3.6"/>
+      <feFlood flood-color="#3c5157" flood-opacity=".8"/>
+      <feComposite in2="blur8" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-10" x="111.36" y="1258.38" width="223.44" height="91.92" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur9" stdDeviation="3.6"/>
+      <feFlood flood-color="#013333" flood-opacity="1"/>
+      <feComposite in2="blur9" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-11" x="255.84" y="1082.46" width="168.24" height="89.52" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur10" stdDeviation="3.6"/>
+      <feFlood flood-color="#003536" flood-opacity="1"/>
+      <feComposite in2="blur10" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-12" x="361.2" y="741.42" width="155.76" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur11" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur11" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-13" x="1100.64" y="557.58" width="155.76" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur12" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur12" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-14" x="1644.72" y="316.86" width="167.76" height="62.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur13" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur13" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-15" x="1115.52" y="102.78" width="322.56" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur14" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur14" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="outer-glow-16" x="31.92" y="35.82" width="322.32" height="90.96" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur15" stdDeviation="3.6"/>
+      <feFlood flood-color="#231f20" flood-opacity=".7"/>
+      <feComposite in2="blur15" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g class="st581">
+    <g id="English-labels">
+      <g id="Pool-background-boxes">
+        <g class="st445">
+          <rect class="st558" x="1387.7" y="327.81" width="171.91" height="69.12" rx="7.07" ry="7.07" data-box-term="ice_sheets_and_glaciers"/>
+        </g>
+        <g class="st441">
+          <rect class="st430" x="1993.7" y="450.55" width="144.29" height="41.04" rx="7.07" ry="7.07" data-box-term="reservoir"/>
+        </g>
+        <g class="st442">
+          <rect class="st555" x="2452.57" y="419.9" width="162.51" height="41.04" rx="7.27" ry="7.27" data-box-term="permafrost"/>
+        </g>
+        <g class="st443">
+          <rect class="st430" x="961.47" y="419.4" width="95.65" height="69.12" rx="7.22" ry="7.22" data-box-term="lakes_saline"/>
+        </g>
+        <g class="st444">
+          <rect class="st213" x="716.68" y="673.49" width="87.64" height="69.12" rx="7.15" ry="7.15" data-box-term="lakes_fresh"/>
+        </g>
+        <g class="st437">
+          <rect class="st555" x="951.87" y="794.95" width="89.9" height="41.04" rx="7.37" ry="7.37" data-box-term="river"/>
+        </g>
+        <g class="st438">
+          <rect class="st434" x="1579.63" y="1042.96" width="185.9" height="41.04" rx="6.99" ry="6.99" data-box-term="soil_moisture"/>
+        </g>
+        <g class="st439">
+          <rect class="st561" x="2140.31" y="978.8" width="191.86" height="41.04" rx="6.99" ry="6.99" data-box-term="groundwater"/>
+        </g>
+        <g class="st440">
+          <rect class="st612" x="1250.32" y="1107.83" width="191.86" height="41.04" rx="6.99" ry="6.99" data-box-term="groundwater"/>
+        </g>
+        <g class="st811">
+          <rect class="st722" x="122.25" y="1269.26" width="201.53" height="70" rx="7.27" ry="7.27" data-box-term="ocean_deep_water_zone"/>
+        </g>
+        <g class="st805">
+          <rect class="st722" x="266.72" y="1093.43" width="146.39" height="67.68" rx="7.05" ry="7.05" data-box-term="ocean_mixed_zone"/>
+        </g>
+        <g class="st810">
+          <rect class="st430" x="372.11" y="752.39" width="133.94" height="69.12" rx="6.94" ry="6.94" data-box-term="wetlands_brackish"/>
+        </g>
+        <g class="st808">
+          <rect class="st558" x="1111.56" y="568.54" width="133.94" height="69.12" rx="6.94" ry="6.94" data-box-term="wetlands_fresh"/>
+        </g>
+        <g class="st813">
+          <rect class="st557" x="1655.76" y="327.81" width="145.74" height="41.04" rx="7.29" ry="7.29" data-box-term="snowpack"/>
+        </g>
+        <g class="st812">
+          <rect class="st159" x="1126.34" y="113.62" width="300.71" height="69.12" rx="6.88" ry="6.88" data-box-term="atmospheric_moisture_over_land"/>
+        </g>
+        <g class="st806">
+          <rect class="st159" x="42.72" y="46.82" width="300.71" height="69.12" rx="7.49" ry="7.49" data-box-term="atmospheric_moisture_over_ocean"/>
+        </g>
+      </g>
+      <g id="Pools">
+        <g id="Pool-sub-group">
+          <g data-term="atmospheric_moisture_over_ocean" class="wc-label">
+            <text class="st378" transform="translate(139.38 104.77)"><tspan x="0" y="0">over ocean</tspan></text>
+          </g>
+          <g data-term="atmospheric_moisture_over_land" class="wc-label">
+            <text class="st378" transform="translate(1230.8102 171.566)"><tspan x="0" y="0">over land</tspan></text>
+          </g>
+          <g data-term="ocean_deep_water_zone" class="wc-label">
+            <text class="st378" transform="translate(142.0737 1323.6816)"><tspan x="0" y="0">deep water zone</tspan></text>
+          </g>
+          <g>
+            <g data-term="ocean_mixed_zone" class="wc-label">
+              <text class="st376" transform="translate(285.2026 1148.7762)"><tspan x="0" y="0">mixed zone</tspan></text>
+            </g>
+            <g data-term="ocean_mixed_zone" class="wc-label">
+              <text class="st379" transform="translate(285.2026 1148.7762)"><tspan x="0" y="0">mixed zone</tspan></text>
+            </g>
+          </g>
+          <g data-term="lakes_saline" class="wc-label">
+            <text class="st378" transform="translate(980.21 477.06)"><tspan x="0" y="0">saline</tspan></text>
+          </g>
+          <g data-term="lakes_fresh" class="wc-label">
+            <text class="st378" transform="translate(735.89 731.61)"><tspan x="0" y="0">fresh</tspan></text>
+          </g>
+          <g data-term="wetlands_brackish" class="wc-label">
+            <text class="st378" transform="translate(399.01 808.28)"><tspan x="0" y="0">brackish</tspan></text>
+          </g>
+          <g data-term="wetlands_fresh" class="wc-label">
+            <text class="st378" transform="translate(1154.4426 627.9096)"><tspan x="0" y="0">fresh</tspan></text>
+          </g>
+        </g>
+        <g id="Pool-group">
+          <g data-term="groundwater" class="wc-label">
+            <text class="st393" transform="translate(2158.4929 1006.9079)"><tspan x="0" y="0">Groundwater</tspan></text>
+          </g>
+          <g data-term="groundwater" class="wc-label">
+            <text class="st393" transform="translate(1268.5123 1135.1111)"><tspan x="0" y="0">Groundwater</tspan></text>
+          </g>
+          <g data-term="atmospheric_moisture_over_land" class="wc-label">
+            <text class="st393" transform="translate(1145.924 145.0368)"><tspan x="0" y="0">Atmospheric moisture</tspan></text>
+          </g>
+          <g>
+            <g data-term="ocean_mixed_zone" class="wc-label">
+              <text class="st396" transform="translate(301.9631 1122.2492)"><tspan x="0" y="0">Ocean</tspan></text>
+            </g>
+            <g data-term="ocean_mixed_zone" class="wc-label">
+              <text class="st397" transform="translate(301.9631 1122.2492)"><tspan x="0" y="0">Ocean</tspan></text>
+            </g>
+          </g>
+          <g data-term="reservoir" class="wc-label">
+            <text class="st393" transform="translate(2002.3984 478.0249)"><tspan x="0" y="0">Reservoirs</tspan></text>
+          </g>
+          <g>
+            <g data-term="permafrost" class="wc-label">
+              <text class="st393" transform="translate(2469.186 449.0268)"><tspan x="0" y="0">Permafrost</tspan></text>
+            </g>
+            <g data-term="permafrost" class="wc-label">
+              <text class="st397" transform="translate(2469.186 449.0268)"><tspan x="0" y="0">Permafrost</tspan></text>
+            </g>
+          </g>
+          <g data-term="snowpack" class="wc-label">
+            <text class="st393" transform="translate(1665.916 355.5015)"><tspan x="0" y="0">Snowpack</tspan></text>
+          </g>
+          <g data-term="ice_sheets_and_glaciers" class="wc-label">
+            <text class="st393" transform="translate(1413.6737 356.9767)"><tspan x="0" y="0" xml:space="preserve">Ice sheets  </tspan><tspan x="-12.46" y="29">and glaciers</tspan></text>
+          </g>
+          <g>
+            <g data-term="ocean_deep_water_zone" class="wc-label">
+              <text class="st396" transform="translate(185.0632 1297.1526)"><tspan x="0" y="0">Ocean</tspan></text>
+            </g>
+            <g data-term="ocean_deep_water_zone" class="wc-label">
+              <text class="st397" transform="translate(185.0632 1297.1526)"><tspan x="0" y="0">Ocean</tspan></text>
+            </g>
+          </g>
+          <g data-term="lakes_fresh" class="wc-label">
+            <text class="st393" transform="translate(725.67 705.08)"><tspan x="0" y="0">Lakes</tspan></text>
+          </g>
+          <g data-term="wetlands_brackish" class="wc-label">
+            <text class="st393" transform="translate(382.3 781.04)"><tspan x="0" y="0">Wetlands</tspan></text>
+          </g>
+          <g data-term="wetlands_fresh" class="wc-label">
+            <text class="st393" transform="translate(1121.4706 600.5547)"><tspan x="0" y="0">Wetlands</tspan></text>
+          </g>
+          <g data-term="river" class="wc-label">
+            <text class="st393" transform="translate(959.87 823.76)"><tspan x="0" y="0">Rivers</tspan></text>
+          </g>
+          <g data-term="soil_moisture" class="wc-label">
+            <text class="st393" transform="translate(1593.5013 1072.4382)"><tspan x="0" y="0">Soil moisture</tspan></text>
+          </g>
+          <g data-term="lakes_saline" class="wc-label">
+            <text class="st393" transform="translate(974.46 450.53)"><tspan x="0" y="0">Lakes</tspan></text>
+          </g>
+          <g data-term="atmospheric_moisture_over_ocean" class="wc-label">
+            <text class="st393" transform="translate(62.31 78.24)"><tspan x="0" y="0">Atmospheric moisture</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="Fluxes-museo-slab-500-italic">
+        <g>
+          <g data-term="precipitation_over_ocean" class="wc-label">
+            <text class="st86" transform="translate(57.45 514)"><tspan x="0" y="0">Precipitation</tspan><tspan x="7.34" y="26">over ocean</tspan></text>
+          </g>
+          <g data-term="precipitation_over_ocean" class="wc-label">
+            <text class="st417" transform="translate(57.45 514)"><tspan x="0" y="0">Precipitation</tspan><tspan x="7.34" y="26">over ocean</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st560">
+            <g data-term="transport_of_moisture_from_ocean_to_land" class="wc-label">
+              <text class="st115" transform="translate(175.69 270.87)"><tspan x="0" y="0">Transport of moisture </tspan><tspan x="15.98" y="26">from ocean to land</tspan></text>
+            </g>
+          </g>
+          <g data-term="transport_of_moisture_from_ocean_to_land" class="wc-label">
+            <text class="st417" transform="translate(175.69 270.87)"><tspan x="0" y="0">Transport of moisture </tspan><tspan x="15.98" y="26">from ocean to land</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st431">
+            <g data-term="snowmelt" class="wc-label">
+              <text class="st98" transform="translate(1841.1035 377.6277)"><tspan x="0" y="0">Snowmelt</tspan></text>
+            </g>
+          </g>
+          <g data-term="snowmelt" class="wc-label">
+            <text class="st417" transform="translate(1841.1035 377.6277)"><tspan x="0" y="0">Snowmelt</tspan></text>
+          </g>
+        </g>
+        <g data-term="ocean_circulation" class="wc-label">
+          <text class="st417" transform="translate(324.61 984.19)"><tspan x="0" y="0">Ocean</tspan><tspan x="-19.99" y="26">circulation</tspan></text>
+        </g>
+        <g>
+          <g class="st54">
+            <g data-term="domestic" class="wc-label">
+              <text class="st120" transform="translate(522.71 706.11)"><tspan x="0" y="0">Domestic</tspan><tspan x="0" y="26">water use</tspan></text>
+            </g>
+          </g>
+          <g data-term="domestic" class="wc-label">
+            <text class="st417" transform="translate(522.71 706.11)"><tspan x="0" y="0">Domestic</tspan><tspan x="0" y="26">water use</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g data-term="municipal" class="wc-label">
+            <text class="st121" transform="translate(891.76 920.98)"><tspan x="0" y="0">Municipal</tspan><tspan x="0" y="26" xml:space="preserve">   water use</tspan></text>
+          </g>
+          <g data-term="municipal" class="wc-label">
+            <text class="st417" transform="translate(891.76 920.98)"><tspan x="0" y="0">Municipal</tspan><tspan x="0" y="26" xml:space="preserve">   water use</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g data-term="industrial" class="wc-label">
+            <text class="st89" transform="translate(1237.128 962.3072)"><tspan x="0" y="0">Industrial</tspan><tspan x="0" y="26">water use</tspan></text>
+          </g>
+          <g data-term="industrial" class="wc-label">
+            <text class="st417" transform="translate(1237.128 962.3072)"><tspan x="0" y="0">Industrial</tspan><tspan x="0" y="26">water use</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st431">
+            <g data-term="agricultural" class="wc-label">
+              <text class="st120" transform="translate(1787.0757 846.6084)"><tspan x="0" y="0">Agricultural</tspan><tspan x="8.66" y="26">water use</tspan></text>
+            </g>
+          </g>
+          <g data-term="agricultural" class="wc-label">
+            <text class="st417" transform="translate(1787.0757 846.6084)"><tspan x="0" y="0">Agricultural</tspan><tspan x="8.66" y="26">water use</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st431">
+            <g data-term="grazing" class="wc-label">
+              <text class="st120" transform="translate(1504.2787 746.9609)"><tspan x="0" y="0">Grazing</tspan><tspan x="-22.66" y="26">water use</tspan></text>
+            </g>
+          </g>
+          <g data-term="grazing" class="wc-label">
+            <text class="st417" transform="translate(1504.2787 746.9609)"><tspan x="0" y="0">Grazing</tspan><tspan x="-22.66" y="26">water use</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st693">
+            <g data-term="evapotranspiration" class="wc-label">
+              <text class="st120" transform="translate(1090.3719 401.6417)"><tspan x="0" y="0">Evapotranspiration</tspan></text>
+            </g>
+          </g>
+          <g data-term="evapotranspiration" class="wc-label">
+            <text class="st417" transform="translate(1090.3719 401.6417)"><tspan x="0" y="0">Evapotranspiration</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st693">
+            <g data-term="evapotranspiration" class="wc-label">
+              <text class="st120" transform="translate(1745.8889 582.4119)"><tspan x="0" y="0">Evapotranspiration</tspan></text>
+            </g>
+          </g>
+          <g data-term="evapotranspiration" class="wc-label">
+            <text class="st417" transform="translate(1745.8889 582.4119)"><tspan x="0" y="0">Evapotranspiration</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st54">
+            <g data-term="runoff" class="wc-label">
+              <text class="st118" transform="translate(596.37 552.98)"><tspan x="0" y="0">Runoff</tspan></text>
+            </g>
+          </g>
+          <g data-term="runoff" class="wc-label">
+            <text class="st417" transform="translate(596.37 552.98)"><tspan x="0" y="0">Runoff</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st54">
+            <g data-term="urban_runoff" class="wc-label">
+              <text class="st120" transform="translate(755.42 854.08)"><tspan x="0" y="0">Urban</tspan><tspan x="0" y="26">runoff</tspan></text>
+            </g>
+          </g>
+          <g data-term="urban_runoff" class="wc-label">
+            <text class="st417" transform="translate(755.42 854.08)"><tspan x="0" y="0">Urban</tspan><tspan x="0" y="26">runoff</tspan></text>
+          </g>
+        </g>
+        <g data-term="ocean_evaporation" class="wc-label">
+          <text class="st417" transform="translate(85.45 891.1)"><tspan x="0" y="0">Ocean</tspan><tspan x="-25.99" y="26">evaporation</tspan></text>
+        </g>
+        <g>
+          <g class="st693">
+            <g data-term="streamflow_to_ocean" class="wc-label">
+              <text class="st116" transform="translate(970.4344 1028.2071)"><tspan x="0" y="0">Streamflow</tspan><tspan x="0" y="26">to ocean</tspan></text>
+            </g>
+          </g>
+          <g data-term="streamflow_to_ocean" class="wc-label">
+            <text class="st417" transform="translate(970.4344 1028.2071)"><tspan x="0" y="0">Streamflow</tspan><tspan x="0" y="26">to ocean</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st693">
+            <g data-term="streamflow_to_closed_basins" class="wc-label">
+              <text class="st120" transform="translate(784.59 441.18)"><tspan x="0" y="0">Streamflow to </tspan><tspan x="4.02" y="26">closed basins</tspan></text>
+            </g>
+          </g>
+          <g data-term="streamflow_to_closed_basins" class="wc-label">
+            <text class="st417" transform="translate(784.59 441.18)"><tspan x="0" y="0">Streamflow to </tspan><tspan x="4.02" y="26">closed basins</tspan></text>
+          </g>
+        </g>
+        <g>
+          <g data-term="groundwater_recharge" class="wc-label">
+            <text class="st120" transform="translate(2309.8214 544.7572)"><tspan x="0" y="0">Groundwater</tspan><tspan x="17.35" y="26" xml:space="preserve">recharge    </tspan></text>
+          </g>
+          <g data-term="groundwater_recharge" class="wc-label">
+            <text class="st417" transform="translate(2309.8214 544.7572)"><tspan x="0" y="0">Groundwater</tspan><tspan x="17.35" y="26">recharge</tspan><tspan class="st391" x="105.34" y="26" xml:space="preserve">    </tspan></text>
+          </g>
+        </g>
+        <g>
+          <g class="st431">
+            <g data-term="precipitation_over_land" class="wc-label">
+              <text class="st98" transform="translate(475.25 332.64)"><tspan x="0" y="0">Precipitation over land</tspan></text>
+            </g>
+          </g>
+          <g data-term="precipitation_over_land" class="wc-label">
+            <text class="st417" transform="translate(475.25 332.64)"><tspan x="0" y="0">Precipitation over land</tspan></text>
+          </g>
+        </g>
+        <g data-term="precipitation_over_land" class="wc-label">
+          <text class="st98" transform="translate(1731.5 199.82)"><tspan x="0" y="0">Precipitation over land</tspan></text>
+        </g>
+        <g data-term="precipitation_over_land" class="wc-label">
+          <text class="st417" transform="translate(1731.5 199.82)"><tspan x="0" y="0">Precipitation over land</tspan></text>
+        </g>
+        <g>
+          <g class="st693">
+            <g data-term="groundwater_discharge_to_ocean" class="wc-label">
+              <text class="st117" transform="translate(504.4112 1324.6252)"><tspan x="0" y="0">Groundwater </tspan><tspan x="0" y="26" xml:space="preserve">    discharge to ocean</tspan></text>
+            </g>
+          </g>
+          <g data-term="groundwater_discharge_to_ocean" class="wc-label">
+            <text class="st417" transform="translate(504.4112 1324.6252)"><tspan x="0" y="0">Groundwater </tspan><tspan x="0" y="26" xml:space="preserve">    discharge to ocean</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
